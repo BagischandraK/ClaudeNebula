@@ -46,6 +46,18 @@ Online integrations depend on their respective services and sign-ins. ClaudeNebu
 
 Add a file, folder or decoy in **File protector → Locations**. The Relevant view groups activity and keeps routine observations in All activity. Attribution can be incomplete. A process holding a file open does not prove it changed the file.
 
+### Try the protection controls in 1.1.0
+
+Start with **Settings → Test protection → Run local self-test** inside File protector. The test uses disposable files and readers.
+
+1. Choose **Create read decoy** in an unsynced local folder. Wait for **Ready** and leave the dedicated subfolder alone. On supported Windows systems the app uses Cloud Files locally to refuse requests for the placeholder’s contents. A scanner can trigger it and a reader may skip it entirely.
+2. To pause eligible readers such as Python or PowerShell, enable **Pause apps on armed files and decoys** in Settings and **Let ClaudeNebula act on this file** on the individual location. In **Activity**, check the evidence and use **Resume app** to release a hold. Filtering routine activity grants no extra privileges.
+3. For an idle local document, choose **Watch file → Temporarily lock this file → Lock file for 2 minutes**. Wait for **File locked**. This blocks new ordinary reads, writes and deletion by all apps, including your own. Save work first and avoid active browser data and synced folders. **Unlock file** ends the lock early.
+
+Read decoys and temporary locks can work with standard access. Pausing on a real file requires usable administrator tracing or existing Windows audit records with sufficient permissions. A completed read may already have returned data. Folder observations alone cannot trigger a reader pause.
+
+### Network controls
+
 Network monitoring starts in **Monitor** mode. **Block list** and **Approved only** require administrator access. Approvals match executable paths and can be restricted to a remote IP, port and protocol. A replacement program at the same path can inherit that decision. Rules for new connections may leave existing traffic active. Emergency isolation can interrupt calls and remote sessions across the PC.
 
 - **Ctrl + Alt + F10** toggles File protector while the app runs, provided the shortcut is available.

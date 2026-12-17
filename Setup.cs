@@ -10,11 +10,11 @@ using System.Threading.Tasks;
 using System.Reflection;
 [assembly:AssemblyTitle("ClaudeNebula Setup")]
 [assembly:AssemblyProduct("ClaudeNebula")]
-[assembly:AssemblyVersion("1.0.0.0")]
+[assembly:AssemblyVersion("1.1.0.0")]
 class Setup : Form {
-    const string version="1.0.0", app="ClaudeNebula", file="ClaudeNebula.exe";
+    const string version="1.1.0", app="ClaudeNebula", file="ClaudeNebula.exe";
     const string url="https://github.com/BagischandraK/ClaudeNebula/releases/download/v"+version+"/";
-    const string runtime="56C7B0B022F64450CE222F26979C54AD5E5FEABF4ADEB74B7D7DC024F10BDF33", core="22569860BD85324049431F5D928852C901569223AB5EC71A3151746A43CA3CB9";
+    const string runtime="56C7B0B022F64450CE222F26979C54AD5E5FEABF4ADEB74B7D7DC024F10BDF33", core="2BBCD4DB1E474A586D385E29D51858B5D3503564AE95A8D9537BD910614E1BAF";
     static string target=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Programs",app,version);
     Label status=new Label {Left=24, Top=86, Width=399, Height=52};
     ProgressBar bar=new ProgressBar {Left=24,Top=148,Width=392, Height=8};
