@@ -16,8 +16,8 @@
 
 | Windows x64 | Size | What you get |
 |---|---:|---|
-| [ClaudeNebula Setup](https://github.com/BagischandraK/ClaudeNebula/releases/latest/download/ClaudeNebula-Setup.exe) | 49 KiB | A small installer that downloads and verifies about 205 MiB from GitHub |
-| [ClaudeNebula Offline](https://github.com/BagischandraK/ClaudeNebula/releases/latest/download/ClaudeNebula-Offline.exe) | 205 MiB | A single EXE containing the app and its runtime |
+| [ClaudeNebula Setup](https://github.com/BagischandraK/ClaudeNebula/releases/latest/download/ClaudeNebula-Setup.exe) | 741 KiB | A small installer that downloads and verifies about 205 MiB from GitHub |
+| [ClaudeNebula Offline](https://github.com/BagischandraK/ClaudeNebula/releases/latest/download/ClaudeNebula-Offline.exe) | 206 MiB | A single EXE containing the app and its runtime |
 
 Run either installer as your usual Windows user. It creates a desktop shortcut and installs under `%LOCALAPPDATA%\Programs\ClaudeNebula`. No separate Python or Git setup is required. You need Microsoft Edge WebView2 and .NET Framework 4.8. Optional background removal, vocal isolation and translation models download on first use, including with the offline installer.
 
@@ -25,7 +25,9 @@ Run either installer as your usual Windows user. It creates a desktop shortcut a
 
 ## Make the sidebar yours
 
-Press **Ctrl + K** to find a tool. Right-click a module to move it to **Favourites** or hide it from the sidebar and search. Restore it in **Settings → Modules**. Hiding a tool leaves its existing jobs and protection settings alone.
+Press **Ctrl + K** to find a tool. Drag the handle on a sidebar item or focus it and press **Alt + Up/Down** to reorder it. Right-click to move, favourite or hide a module. Favourites stay at the top. **Settings → Modules** lets you restore hidden tools or reset the order.
+
+Hiding a module leaves its jobs and protection settings alone. To stop saving new clipboard items, turn off **Clipboard capture** in Settings or Clipboard. This also stops wallet address checks. The setting persists across restarts, and existing items follow your retention rules.
 
 ![ClaudeNebula with Screen OCR in Favourites and the file converter open](art/desktop.png)
 
@@ -70,7 +72,7 @@ Network endpoints stay in memory for up to five minutes. Saved network rules and
 
 Automatic updates are on by default. ClaudeNebula checks GitHub at launch and every six hours, verifies an Ed25519 signature, and provides a 60-second countdown before restarting. Save your work. Switch to notifications or manual checks in Settings. Updating requires a standard-user session. Major runtime changes may require a new installer.
 
-To remove the app, disable launch at sign-in if enabled, quit from the tray, then remove the installation folder and shortcut. Personal data is kept separately in the legacy `%LOCALAPPDATA%\local.omni.desktop` folder. This folder can be shared with earlier versions, so check it before deleting anything.
+Quit ClaudeNebula from the tray and run Setup again to maintain an installation. **Repair** keeps your settings and replaces missing or changed app files. **Reinstall** resets preferences and app data after confirmation, backing up the shared profile first. **Uninstall** removes the selected app but keeps your data. All versions share the profile in `%LOCALAPPDATA%\local.omni.desktop`.
 
 [Component credits and notices](CREDITS.md) · [Report a problem](https://github.com/BagischandraK/ClaudeNebula/issues/new)
 
